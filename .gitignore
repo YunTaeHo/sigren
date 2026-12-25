@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+apps/office/dist/
+__pycache__/
+scripts/company-words.json

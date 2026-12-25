@@ -1,0 +1,334 @@
+{
+ "apps/office/src/App.jsx": {
+  "comments": 0,
+  "longLines": 2
+ },
+ "apps/office/src/ConnBar.jsx": {
+  "comments": 0,
+  "longLines": 2
+ },
+ "apps/office/src/CrewStrip.jsx": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/Hud.jsx": {
+  "comments": 0,
+  "longLines": 4
+ },
+ "apps/office/src/RichText.jsx": {
+  "comments": 0,
+  "longLines": 7
+ },
+ "apps/office/src/SectionBoundary.jsx": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/SessionPanels.jsx": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/TalkKit.jsx": {
+  "comments": 0,
+  "longLines": 13
+ },
+ "apps/office/src/TalkMore.jsx": {
+  "comments": 1,
+  "longLines": 1
+ },
+ "apps/office/src/TalkReports.jsx": {
+  "comments": 1,
+  "longLines": 2
+ },
+ "apps/office/src/TalkSchedule.jsx": {
+  "comments": 0,
+  "longLines": 3
+ },
+ "apps/office/src/TalkWork.jsx": {
+  "comments": 1,
+  "longLines": 0
+ },
+ "apps/office/src/VillageActivity.jsx": {
+  "comments": 0,
+  "longLines": 6
+ },
+ "apps/office/src/Workshop.jsx": {
+  "comments": 11,
+  "longLines": 42
+ },
+ "apps/office/src/World.jsx": {
+  "comments": 14,
+  "longLines": 47
+ },
+ "apps/office/src/activity-look.js": {
+  "comments": 2,
+  "longLines": 0
+ },
+ "apps/office/src/actor-clone.js": {
+  "comments": 4,
+  "longLines": 0
+ },
+ "apps/office/src/ask.js": {
+  "comments": 1,
+  "longLines": 0
+ },
+ "apps/office/src/camera-monitor.js": {
+  "comments": 1,
+  "longLines": 0
+ },
+ "apps/office/src/camera-motion.js": {
+  "comments": 8,
+  "longLines": 0
+ },
+ "apps/office/src/crew-status.js": {
+  "comments": 4,
+  "longLines": 0
+ },
+ "apps/office/src/doing.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/dpr-watch.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/kit.jsx": {
+  "comments": 5,
+  "longLines": 6
+ },
+ "apps/office/src/labels.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/live.js": {
+  "comments": 1,
+  "longLines": 2
+ },
+ "apps/office/src/main.jsx": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/model.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/net.js": {
+  "comments": 3,
+  "longLines": 3
+ },
+ "apps/office/src/report-reply.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/report-state.js": {
+  "comments": 2,
+  "longLines": 0
+ },
+ "apps/office/src/rest-anim.js": {
+  "comments": 1,
+  "longLines": 0
+ },
+ "apps/office/src/right-panels.js": {
+  "comments": 2,
+  "longLines": 0
+ },
+ "apps/office/src/staff.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/talk-channels.js": {
+  "comments": 3,
+  "longLines": 2
+ },
+ "apps/office/src/talk-look.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/talk-pages.js": {
+  "comments": 1,
+  "longLines": 0
+ },
+ "apps/office/src/talk-refresh.js": {
+  "comments": 2,
+  "longLines": 0
+ },
+ "apps/office/src/talk-view.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/talk-work.js": {
+  "comments": 1,
+  "longLines": 0
+ },
+ "apps/office/src/talkItems.js": {
+  "comments": 3,
+  "longLines": 0
+ },
+ "apps/office/src/turn.js": {
+  "comments": 1,
+  "longLines": 0
+ },
+ "apps/office/src/useTalkHistory.js": {
+  "comments": 4,
+  "longLines": 0
+ },
+ "apps/office/src/village-activity.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/src/village-list.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/office/vite.config.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/server/brief.mjs": {
+  "comments": 1,
+  "longLines": 3
+ },
+ "apps/server/camera-events.mjs": {
+  "comments": 1,
+  "longLines": 0
+ },
+ "apps/server/delivery-document.mjs": {
+  "comments": 6,
+  "longLines": 0
+ },
+ "apps/server/json-store.mjs": {
+  "comments": 2,
+  "longLines": 0
+ },
+ "apps/server/live-guard.mjs": {
+  "comments": 2,
+  "longLines": 1
+ },
+ "apps/server/monitor.mjs": {
+  "comments": 0,
+  "longLines": 4
+ },
+ "apps/server/office-address.mjs": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/server/outbox.mjs": {
+  "comments": 9,
+  "longLines": 6
+ },
+ "apps/server/protocol-metrics.mjs": {
+  "comments": 1,
+  "longLines": 0
+ },
+ "apps/server/recent-pages.mjs": {
+  "comments": 3,
+  "longLines": 0
+ },
+ "apps/server/report-marks.mjs": {
+  "comments": 3,
+  "longLines": 0
+ },
+ "apps/server/routes-agent.mjs": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/server/routes-office.mjs": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/server/routes-orders.mjs": {
+  "comments": 3,
+  "longLines": 1
+ },
+ "apps/server/routes-session-read.mjs": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/server/routes-stream.mjs": {
+  "comments": 0,
+  "longLines": 1
+ },
+ "apps/server/routes-system.mjs": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/server/send-priority.mjs": {
+  "comments": 3,
+  "longLines": 0
+ },
+ "apps/server/services-delivery.mjs": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/server/services-live.mjs": {
+  "comments": 0,
+  "longLines": 1
+ },
+ "apps/server/services-records.mjs": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/server/services-sessions.mjs": {
+  "comments": 1,
+  "longLines": 2
+ },
+ "apps/server/services-watch.mjs": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/server/session-recent.mjs": {
+  "comments": 14,
+  "longLines": 1
+ },
+ "apps/server/session-work.mjs": {
+  "comments": 7,
+  "longLines": 0
+ },
+ "apps/server/sigren-access.mjs": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "apps/server/sigren-runtime.mjs": {
+  "comments": 2,
+  "longLines": 1
+ },
+ "apps/server/sigren.mjs": {
+  "comments": 1,
+  "longLines": 2
+ },
+ "apps/server/talk-source.mjs": {
+  "comments": 9,
+  "longLines": 0
+ },
+ "apps/server/team-context.mjs": {
+  "comments": 4,
+  "longLines": 2
+ },
+ "apps/server/villager-conversation-send.mjs": {
+  "comments": 2,
+  "longLines": 2
+ },
+ "apps/server/villager-conversation.mjs": {
+  "comments": 2,
+  "longLines": 1
+ },
+ "apps/server/villager-message.mjs": {
+  "comments": 5,
+  "longLines": 2
+ },
+ "apps/server/watches.mjs": {
+  "comments": 9,
+  "longLines": 10
+ },
+ "shared/game-rules/teams.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "shared/protocol/dict-v1.js": {
+  "comments": 0,
+  "longLines": 0
+ },
+ "shared/protocol/msg-v1.js": {
+  "comments": 34,
+  "longLines": 5
+ }
+}
