@@ -1,13 +1,13 @@
 import {execFileSync} from 'node:child_process';
 import {existsSync,readFileSync,writeFileSync} from 'node:fs';
-import {basename,dirname,join,normalize} from 'node:path';
+import {join,posix} from 'node:path';
 import {fileURLToPath} from 'node:url';
 
 export const MAX_LINE=160;
 export const MAX_NEW_FILE_BYTES=20000;
 const ROOT=fileURLToPath(new URL('..',import.meta.url));
 const LIMITS_FILE='scripts/code-rules-limits.json';
-const CORE_DOC='docs/시그렌_핵심.md';
+const CORE_DOC='docs/architecture.md';
 const GUIDE='AGENTS.md';
 const MAX_CORE_LINES=120;
 const ENTRY_DOCS=['README.md',GUIDE,CORE_DOC];
@@ -55,7 +55,7 @@ export function lowerLimits(limits,files){
 export function findBrokenLinks(doc,text,exists){
   const links=[...text.matchAll(/\]\(([^)#]+\.md)\)/g)].map(match=>match[1]);
   return links
-    .map(link=>normalize(join(dirname(doc),link)))
+    .map(link=>posix.join(posix.dirname(doc),link))
     .filter(path=>!exists(path))
     .map(path=>`${doc}: 없는 문서 ${path}`);
 }
@@ -79,7 +79,7 @@ function tableDocuments(guide){
     previousRow=isRow;
     if(!inTable)continue;
     for(const link of row.matchAll(/\[[^\]]+\]\(([^)#]+\.md)\)/g)){
-      documents.add(normalize(link[1]));
+      documents.add(posix.normalize(link[1]));
     }
   }
   return documents;
@@ -87,7 +87,7 @@ function tableDocuments(guide){
 
 export function findDocProblems(paths,read,exists){
   const problems=ENTRY_DOCS.flatMap(doc=>findBrokenLinks(doc,read(doc),exists));
-  const names=new Set(paths.map(path=>basename(path)));
+  const names=new Set(paths.map(path=>posix.basename(path)));
   const core=read(CORE_DOC);
   const lineCount=core.split('\n').length-Number(core.endsWith('\n'));
   if(lineCount>MAX_CORE_LINES)problems.push(`${CORE_DOC}: ${lineCount}줄, 허용 ${MAX_CORE_LINES}줄`);

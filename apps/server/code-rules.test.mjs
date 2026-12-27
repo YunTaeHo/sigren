@@ -46,7 +46,7 @@ test('주석, 줄바꿈, 안쪽 이름만 바꾸면 같은 코드로 보고 동�
 const featureLink='[보고](docs/보고.md)';
 const guideTable='| 증상 | 문서 |\n|---|---|\n';
 function documentProblems({core='',guide=guideTable+'| 보고가 안 보임 | '+featureLink+' |',readme='',extra=[]}={}){
-  const files={'AGENTS.md':guide,'README.md':readme,'docs/시그렌_핵심.md':core,'docs/보고.md':''};
+  const files={'AGENTS.md':guide,'README.md':readme,'docs/architecture.md':core,'docs/보고.md':''};
   return findDocProblems([...Object.keys(files),...extra],path=>files[path],path=>Object.hasOwn(files,path));
 }
 
@@ -54,7 +54,7 @@ test('핵심 지도는 마지막 줄바꿈 유무와 관계없이 119줄과 120�
   for(const end of ['','\n','\r\n']){
     for(const count of [119,120,121]){
       const core=Array(count).fill('안내').join('\n')+end;
-      const expected=count===121?['docs/시그렌_핵심.md: 121줄, 허용 120줄']:[];
+      const expected=count===121?['docs/architecture.md: 121줄, 허용 120줄']:[];
       assert.deepEqual(documentProblems({core}),expected);
     }
   }
@@ -76,8 +76,8 @@ test('안내표의 여러 링크와 기존 문서·파일·서버 경로 검사�
   assert.deepEqual(documentProblems({guide,core,extra,readme:'[옛 문서](옛문서.md)'}),[
     'README.md: 없는 문서 옛문서.md',
     'AGENTS.md: 없는 문서 docs/기타.md',
-    'docs/시그렌_핵심.md: 없는 파일 없는파일.js',
-    'docs/시그렌_핵심.md: 빠진 파일 routes-sample.mjs',
-    'docs/시그렌_핵심.md: 빠진 파일 services-sample.mjs',
+    'docs/architecture.md: 없는 파일 없는파일.js',
+    'docs/architecture.md: 빠진 파일 routes-sample.mjs',
+    'docs/architecture.md: 빠진 파일 services-sample.mjs',
   ]);
 });

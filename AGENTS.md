@@ -60,12 +60,13 @@ These commands check the rules, compare executable code before and after cleanup
 
 Obtain approval before remote pushes, publication, external messages, paid operations, permission or access changes, or deleting records. Never read or print tokens or secrets.
 
-## Compatibility links
+## Guide language selectors
 
 | Topic | Language selector |
 |---|---|
-| Getting started | [Choose a language](docs/시그렌_개인앱_처음안내.md) |
-| My Turn | [Choose a language](docs/시그렌_내_차례.md) |
-| Village activity | [Choose a language](docs/시그렌_마을활동.md) |
-| Reports and requests | [Choose a language](docs/시그렌_보고와_부탁.md) |
-| Message format | [Choose a language](docs/시그렌_보내는_글.md) |
+| Architecture | [Choose a language](docs/architecture.md) |
+| Getting started | [Choose a language](docs/getting-started.md) |
+| My Turn | [Choose a language](docs/my-turn.md) |
+| Village activity | [Choose a language](docs/village.md) |
+| Reports and requests | [Choose a language](docs/reports.md) |
+| Message format | [Choose a language](docs/messages.md) |
