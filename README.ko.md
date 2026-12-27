@@ -90,6 +90,10 @@ node --test scripts/*.test.mjs apps/office/*.test.mjs apps/office/src/*.test.mjs
 
 사람 메일이나 긴 대화 번호가 들어오면 `scripts/company-text.test.mjs`가 떨어집니다. 패키지를 바꾸면 `node scripts/notices.mjs`로 고지 파일을 다시 만듭니다.
 
+## 라이선스
+
+시그렌에는 [MIT 라이선스](LICENSE)가 적용됩니다. 외부 소프트웨어, 그림, 3D 모델에는 각각의 원래 라이선스가 적용됩니다.
+
 ## 다른 사람의 공개 소프트웨어와 그림
 
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)에 있습니다. 앱에서는 설정의 「쓰인 공개 소프트웨어」로 봅니다.

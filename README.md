@@ -92,6 +92,10 @@ node --test scripts/*.test.mjs apps/office/*.test.mjs apps/office/src/*.test.mjs
 
 If an email address or a long conversation ID gets in, `scripts/company-text.test.mjs` fails. After changing packages, run `node scripts/notices.mjs` to rebuild the notices.
 
+## License
+
+Sigren is licensed under the [MIT License](LICENSE). Third-party software and assets retain their own licenses.
+
 ## Third-party software and images
 
 See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). In the app, open 「쓰인 공개 소프트웨어」 in settings.
