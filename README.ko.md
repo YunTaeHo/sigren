@@ -64,7 +64,7 @@ node apps/server/start-personal.mjs
 
 ## 보안 문제를 찾았다면
 
-공개 이슈로 올리지 말아 주세요. [SECURITY.md](SECURITY.md)에 알리는 방법이 있습니다.
+공개 이슈로 올리지 말아 주세요. [보안 안내](docs/ko/security.md)에 알리는 방법이 있습니다.
 
 ## 어디부터 읽나
 
@@ -96,4 +96,4 @@ node --test scripts/*.test.mjs apps/office/*.test.mjs apps/office/src/*.test.mjs
 
 ## 다른 사람의 공개 소프트웨어와 그림
 
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)에 있습니다. 앱에서는 설정의 「쓰인 공개 소프트웨어」로 봅니다.
+[외부 소프트웨어와 그림의 라이선스](docs/ko/third-party.md)에 있습니다. 앱에서는 설정의 「쓰인 공개 소프트웨어」로 봅니다.

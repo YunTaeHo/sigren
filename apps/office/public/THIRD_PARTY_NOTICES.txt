@@ -1,14 +1,12 @@
-시그렌에 들어 있는 다른 사람의 공개 소프트웨어와 그 허락 원문입니다.
-This file lists third-party software and assets included in Sigren, with their license texts.
+Third-party software and assets included in Sigren
 
-그림과 3D 모델 (모두 CC0 1.0, 이름을 적을 의무는 없지만 고마운 마음으로 적습니다)
-- KayKit 모델과 동작: Kay Lousberg, https://www.kaylousberg.com
-- 소품과 화면 그림: Kenney, https://www.kenney.nl
-- 하늘 「Kloofendal 48d Partly Cloudy (Pure Sky)」: Greg Zaal, Jarod Guest, https://polyhaven.com
-자세한 목록은 models/LICENSES.md에 있습니다.
+Images and 3D models (CC0 1.0)
+- KayKit models and animation: Kay Lousberg, https://www.kaylousberg.com
+- Props and interface graphics: Kenney, https://www.kenney.nl
+- Kloofendal 48d Partly Cloudy (Pure Sky): Greg Zaal and Jarod Guest, https://polyhaven.com
+See models/LICENSES.md for asset details.
 
-이모지
-- 이름표의 이모지는 글자입니다. 그림은 보는 기기의 글꼴이 그리고, 이모지 그림이나 이름 표는 들어 있지 않습니다.
+Emoji in name tags are text rendered by the device font. No emoji artwork or name table is bundled.
 
 ==============================================================================
 @babel/runtime 7.29.20

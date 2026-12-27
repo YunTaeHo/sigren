@@ -1,21 +1,13 @@
-# Security · 보안
+# Security
 
-## Reporting a problem
+**English** · [한국어](docs/ko/security.md) · [日本語](docs/ja/security.md) · [简体中文](docs/zh-CN/security.md) · [繁體中文](docs/zh-TW/security.md)
 
-Please do not open a public issue. On this repository's GitHub page, choose **Security → Report a vulnerability**. Only the maintainer can see what you send there.
+## Reporting a vulnerability
 
-Tell us what you did, what happened, and your macOS, Node.js, and Claude Code versions. Do not include real keys or passwords. This is a one-person project, so we cannot promise a reply time.
+Do not open a public issue or post a screenshot containing sensitive data. On the repository’s **Security** tab, choose **Report a vulnerability** if available. If private reporting is unavailable, do not post the details publicly.
 
-Problems in Claude Code itself should be [reported to Anthropic](https://code.claude.com/docs/en/legal-and-compliance).
+Describe what you did, what happened, and the versions of macOS, Node.js and Claude Code. Omit credentials, private files and real conversations. Sigren is maintained by one person, so there is no guaranteed response time.
 
-## 문제를 알리는 방법
+For problems in Claude Code itself, contact [Anthropic](https://code.claude.com/docs/en/legal-and-compliance).
 
-공개 이슈로 올리지 말아 주세요. 이 저장소의 GitHub 화면에서 **Security → Report a vulnerability**를 누르면 관리하는 사람만 볼 수 있습니다.
-
-무엇을 했고 무슨 일이 생겼는지와 macOS, Node.js, Claude Code의 판 번호를 적어 주세요. 진짜 열쇠나 비밀번호는 넣지 마세요. 한 사람이 관리해서 답하는 날짜를 약속하지 못합니다.
-
-Claude Code 자체의 문제는 [Anthropic에 알려 주세요](https://code.claude.com/docs/en/legal-and-compliance).
-
-## Known limits · 알려진 한계
-
-[README: Risks it cannot prevent](README.md#risks-it-cannot-prevent) · [README: 막지 못하는 위험](README.ko.md#막지-못하는-위험)
+[Risks it cannot prevent](README.md#risks-it-cannot-prevent)

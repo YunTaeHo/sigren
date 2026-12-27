@@ -16,17 +16,15 @@ const TEXTS_FROM_REPOSITORY={
   maath:'maath.txt',
   'stats-gl':'stats-gl.txt',
 };
-const HEADING=`시그렌에 들어 있는 다른 사람의 공개 소프트웨어와 그 허락 원문입니다.
-This file lists third-party software and assets included in Sigren, with their license texts.
+const HEADING=`Third-party software and assets included in Sigren
 
-그림과 3D 모델 (모두 CC0 1.0, 이름을 적을 의무는 없지만 고마운 마음으로 적습니다)
-- KayKit 모델과 동작: Kay Lousberg, https://www.kaylousberg.com
-- 소품과 화면 그림: Kenney, https://www.kenney.nl
-- 하늘 「Kloofendal 48d Partly Cloudy (Pure Sky)」: Greg Zaal, Jarod Guest, https://polyhaven.com
-자세한 목록은 models/LICENSES.md에 있습니다.
+Images and 3D models (CC0 1.0)
+- KayKit models and animation: Kay Lousberg, https://www.kaylousberg.com
+- Props and interface graphics: Kenney, https://www.kenney.nl
+- Kloofendal 48d Partly Cloudy (Pure Sky): Greg Zaal and Jarod Guest, https://polyhaven.com
+See models/LICENSES.md for asset details.
 
-이모지
-- 이름표의 이모지는 글자입니다. 그림은 보는 기기의 글꼴이 그리고, 이모지 그림이나 이름 표는 들어 있지 않습니다.`;
+Emoji in name tags are text rendered by the device font. No emoji artwork or name table is bundled.`;
 
 export function shippedPackages(){
   const {packages}=JSON.parse(readFileSync(join(OFFICE,'package-lock.json'),'utf8'));
@@ -54,32 +52,27 @@ export function buildNotices(){
   return `${HEADING}\n\n${sections.join('\n\n')}\n`;
 }
 
-const SUMMARY_HEADING=`# Third-party notices · 다른 사람의 공개 소프트웨어와 그림
+const SUMMARY_HEADING=`# Third-party notices
 
-Full license texts · 허락 원문 전체: [THIRD_PARTY_NOTICES.txt](apps/office/public/THIRD_PARTY_NOTICES.txt)
+**English** · [한국어](docs/ko/third-party.md) · [日本語](docs/ja/third-party.md) · [简体中文](docs/zh-CN/third-party.md) · [繁體中文](docs/zh-TW/third-party.md)
 
-## Images and 3D models · 그림과 3D 모델
+[Full license texts](apps/office/public/THIRD_PARTY_NOTICES.txt) · [Asset sources](apps/office/public/models/LICENSES.md)
 
-| What · 무엇 | Who · 만든 사람 | License · 허락 |
+| Asset | Creator | License |
 |---|---|---|
-| Characters, buildings, props, animations · 캐릭터, 건물, 소품, 동작 | [Kay Lousberg (KayKit)](https://www.kaylousberg.com) | CC0 1.0 |
-| Props and interface images · 소품과 화면 그림 | [Kenney](https://www.kenney.nl) | CC0 1.0 |
-| Sky "Kloofendal 48d Partly Cloudy (Pure Sky)" · 하늘 | [Greg Zaal, Jarod Guest (Poly Haven)](https://polyhaven.com) | CC0 1.0 |
+| Characters, buildings, props and animations | [Kay Lousberg (KayKit)](https://www.kaylousberg.com) | CC0 1.0 |
+| Props and interface graphics | [Kenney](https://www.kenney.nl) | CC0 1.0 |
+| Sky: Kloofendal 48d Partly Cloudy (Pure Sky) | [Greg Zaal, Jarod Guest (Poly Haven)](https://polyhaven.com) | CC0 1.0 |
 
-File by file · 파일별 목록: [LICENSES.md](apps/office/public/models/LICENSES.md)
+Name tags use the device font. No emoji artwork or name table is bundled. Build tools fetched by npm are not shipped with the app.
 
-Emoji in name tags are plain text drawn by your device's font. No emoji artwork or emoji name table is included.
-이름표의 이모지는 글자이고 기기의 글꼴이 그립니다. 이모지 그림이나 이름 표는 들어 있지 않습니다.
-
-## Packages in the app · 앱에 들어가는 패키지
-
-Build tools are downloaded by npm and are not part of the app. 화면을 만드는 도구는 npm이 받으며 앱에 들어가지 않습니다.
+## Packages shipped with the app
 
 | Package | Version | License |
 |---|---|---|`;
 
 export function buildSummary(){
-  const rows=shippedPackages().map(({name,version,license})=>`| ${name} | ${version} | ${license||'See full text · 원문 참고'} |`);
+  const rows=shippedPackages().map(({name,version,license})=>`| ${name} | ${version} | ${license||'See full text'} |`);
   return `${SUMMARY_HEADING}\n${rows.join('\n')}\n`;
 }
 

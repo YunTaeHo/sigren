@@ -41,7 +41,7 @@ node apps/server/start-personal.mjs
 
 ## 保護できないこと
 
-AI はデータフォルダーの `runtime/claude/work` 内を確認なしで編集します。シェルコマンドの実行は有効にできませんが、変更したスクリプトを自分で実行すると自分の権限で動きます。先に差分を確認してください。同じ Mac 上の別のプログラムが会話を読んだり、本人として送信したりする可能性があります。脆弱性は公開せず [セキュリティ窓口](SECURITY.md)へ。
+AI はデータフォルダーの `runtime/claude/work` 内を確認なしで編集します。シェルコマンドの実行は有効にできませんが、変更したスクリプトを自分で実行すると自分の権限で動きます。先に差分を確認してください。同じ Mac 上の別のプログラムが会話を読んだり、本人として送信したりする可能性があります。脆弱性は公開せず [セキュリティ窓口](docs/ja/security.md)へ。
 
 ## ガイド
 
@@ -59,4 +59,4 @@ node --test scripts/*.test.mjs apps/office/*.test.mjs apps/office/src/*.test.mjs
 
 ## ライセンス
 
-Sigren は [MIT](LICENSE) です。[外部ソフトウェアと素材](THIRD_PARTY_NOTICES.md)には各提供元のライセンスが適用されます。
+Sigren は [MIT](LICENSE) です。[外部ソフトウェアと素材](docs/ja/third-party.md)には各提供元のライセンスが適用されます。

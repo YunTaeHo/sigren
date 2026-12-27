@@ -14,7 +14,7 @@
 | 부탁 | AI가 부탁 → 받음 → 결과 → 부탁한 AI를 깨움 | `watches.mjs` · `brief.mjs` · `msg-v1.js` |
 | 보고 | AI가 보고 → 저장 → [내 차례](my-turn.md)에서 확인 | `team-context.mjs` · `my-turn.mjs` · `MyTurn.jsx` |
 
-절대 깨지면 안 되는 것은 [AGENTS.md](../../AGENTS.md)에 있습니다.
+절대 깨지면 안 되는 것은 [개발 지침](agent-guide.md)에 있습니다.
 
 ## 말이 늦거나 안 갔을 때 보는 순서
 

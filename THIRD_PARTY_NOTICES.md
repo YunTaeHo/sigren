@@ -1,23 +1,18 @@
-# Third-party notices · 다른 사람의 공개 소프트웨어와 그림
+# Third-party notices
 
-Full license texts · 허락 원문 전체: [THIRD_PARTY_NOTICES.txt](apps/office/public/THIRD_PARTY_NOTICES.txt)
+**English** · [한국어](docs/ko/third-party.md) · [日本語](docs/ja/third-party.md) · [简体中文](docs/zh-CN/third-party.md) · [繁體中文](docs/zh-TW/third-party.md)
 
-## Images and 3D models · 그림과 3D 모델
+[Full license texts](apps/office/public/THIRD_PARTY_NOTICES.txt) · [Asset sources](apps/office/public/models/LICENSES.md)
 
-| What · 무엇 | Who · 만든 사람 | License · 허락 |
+| Asset | Creator | License |
 |---|---|---|
-| Characters, buildings, props, animations · 캐릭터, 건물, 소품, 동작 | [Kay Lousberg (KayKit)](https://www.kaylousberg.com) | CC0 1.0 |
-| Props and interface images · 소품과 화면 그림 | [Kenney](https://www.kenney.nl) | CC0 1.0 |
-| Sky "Kloofendal 48d Partly Cloudy (Pure Sky)" · 하늘 | [Greg Zaal, Jarod Guest (Poly Haven)](https://polyhaven.com) | CC0 1.0 |
+| Characters, buildings, props and animations | [Kay Lousberg (KayKit)](https://www.kaylousberg.com) | CC0 1.0 |
+| Props and interface graphics | [Kenney](https://www.kenney.nl) | CC0 1.0 |
+| Sky: Kloofendal 48d Partly Cloudy (Pure Sky) | [Greg Zaal, Jarod Guest (Poly Haven)](https://polyhaven.com) | CC0 1.0 |
 
-File by file · 파일별 목록: [LICENSES.md](apps/office/public/models/LICENSES.md)
+Name tags use the device font. No emoji artwork or name table is bundled. Build tools fetched by npm are not shipped with the app.
 
-Emoji in name tags are plain text drawn by your device's font. No emoji artwork or emoji name table is included.
-이름표의 이모지는 글자이고 기기의 글꼴이 그립니다. 이모지 그림이나 이름 표는 들어 있지 않습니다.
-
-## Packages in the app · 앱에 들어가는 패키지
-
-Build tools are downloaded by npm and are not part of the app. 화면을 만드는 도구는 npm이 받으며 앱에 들어가지 않습니다.
+## Packages shipped with the app
 
 | Package | Version | License |
 |---|---|---|
@@ -86,7 +81,7 @@ Build tools are downloaded by npm and are not part of the app. 화면을 만드�
 | zustand | 4.5.7 | MIT |
 | use-sync-external-store | 1.7.0 | MIT |
 | utility-types | 3.11.0 | MIT |
-| webgl-constants | 1.1.1 | See full text · 원문 참고 |
+| webgl-constants | 1.1.1 | See full text |
 | webgl-sdf-generator | 1.1.1 | MIT |
 | which | 2.0.2 | ISC |
 | zustand | 5.1.0 | MIT |

@@ -41,7 +41,7 @@ node apps/server/start-personal.mjs
 
 ## 仍然存在的風險
 
-AI 可直接修改資料目錄下 `runtime/claude/work` 內的檔案，不會先徵求同意。它不能執行 shell 指令，也無法開啟此權限。你親自執行修改過的指令稿時，指令稿具有你的權限，請先檢查變更。同一部 Mac 上的其他程式可能讀取對話並冒用你的身分傳送訊息。請依[安全說明](SECURITY.md)私下回報漏洞，不要公開發文。
+AI 可直接修改資料目錄下 `runtime/claude/work` 內的檔案，不會先徵求同意。它不能執行 shell 指令，也無法開啟此權限。你親自執行修改過的指令稿時，指令稿具有你的權限，請先檢查變更。同一部 Mac 上的其他程式可能讀取對話並冒用你的身分傳送訊息。請依[安全說明](docs/zh-TW/security.md)私下回報漏洞，不要公開發文。
 
 ## 文件
 
@@ -59,4 +59,4 @@ node --test scripts/*.test.mjs apps/office/*.test.mjs apps/office/src/*.test.mjs
 
 ## 授權條款
 
-Sigren 採用 [MIT 授權條款](LICENSE)。[第三方軟體和素材](THIRD_PARTY_NOTICES.md)適用各自的授權條款。
+Sigren 採用 [MIT 授權條款](LICENSE)。[第三方軟體和素材](docs/zh-TW/third-party.md)適用各自的授權條款。
