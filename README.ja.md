@@ -47,6 +47,7 @@ AI はデータフォルダーの `runtime/claude/work` 内を確認なしで編
 
 - [はじめに](docs/ja/getting-started.md) · [自分の番](docs/ja/my-turn.md) · [村の様子](docs/ja/village.md)
 - [報告と依頼](docs/ja/reports.md) · [メッセージの書式](docs/ja/messages.md) · [設計ガイド](docs/ja/architecture.md)
+- [AI 向け開発ガイド](docs/ja/agent-guide.md)
 
 ## テスト
 

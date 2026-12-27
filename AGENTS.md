@@ -1,6 +1,6 @@
 # Working on Sigren
 
-**English** · [한국어](docs/ko/agent-guide.md)
+**English** · [한국어](docs/ko/agent-guide.md) · [日本語](docs/ja/agent-guide.md) · [简体中文](docs/zh-CN/agent-guide.md) · [繁體中文](docs/zh-TW/agent-guide.md)
 
 ## Before editing
 

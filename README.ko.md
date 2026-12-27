@@ -80,6 +80,7 @@ node apps/server/start-personal.mjs
 | `shared` | 서버와 화면이 같이 쓰는 규칙과 AI끼리 쓰는 말 형식 |
 | `scripts` | 검사 도구 |
 | `docs` | 기능별 문서 |
+- [AI 개발 지침](docs/ko/agent-guide.md)
 
 ## 시험
 

@@ -80,6 +80,7 @@ Start with the first three guides to use the village. The second row covers the 
 | `shared` | Rules shared by the server and the screen, and the message format between AIs |
 | `scripts` | Checking tools |
 | `docs` | One document per feature |
+- [AI contributor guide](AGENTS.md)
 
 ## Tests
 

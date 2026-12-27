@@ -1,6 +1,6 @@
 # 시그렌 코드를 고치는 AI가 지킬 것
 
-[English](../../AGENTS.md) · **한국어**
+[English](../../AGENTS.md) · **한국어** · [日本語](../ja/agent-guide.md) · [简体中文](../zh-CN/agent-guide.md) · [繁體中文](../zh-TW/agent-guide.md)
 
 ## 시작하기 전에
 

@@ -47,6 +47,7 @@ AI 可直接修改数据目录下 `runtime/claude/work` 内的文件，不会先
 
 - [快速上手](docs/zh-CN/getting-started.md) · [轮到我了](docs/zh-CN/my-turn.md) · [村庄动态](docs/zh-CN/village.md)
 - [报告与委托](docs/zh-CN/reports.md) · [消息格式](docs/zh-CN/messages.md) · [架构指南](docs/zh-CN/architecture.md)
+- [AI 开发指南](docs/zh-CN/agent-guide.md)
 
 ## 测试
 
