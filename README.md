@@ -1,8 +1,8 @@
-# Sigren (시그렌)
+# Sigren
 
-[한국어](README.ko.md)
+**English** · [한국어](README.ko.md) · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
-Sigren is a small 3D village that runs on your Mac. You give work to several AI teammates, and everything that needs *your* answer is collected in one place called 「내 차례」 (My turn). It runs Claude Code, which you install and sign in to yourself.
+Sigren is a small 3D village that runs on your Mac. You give work to several AI teammates, and everything that needs *your* answer is collected in one place called **My Turn**. It runs Claude Code, which you install and sign in to yourself.
 
 ![Sigren’s 3D village with the central castle, team buildings, and My Turn in the top bar](./sigren-village.jpg)
 
@@ -40,12 +40,12 @@ Your data stays in `~/Library/Application Support/SigrenPersonal`. Use `--data <
 
 - Guided start: your name, connection check, first task
 - Talking to five AI teammates: lead, research, development, verification, review
-- 「내 차례」: questions, stopped work, and new reports in one window
+- My Turn: questions, stopped work, and new reports in one window
 - Status of Claude Code sessions you opened in other terminals (working, waiting, idle). You answer in that terminal.
 
 ## What does not work yet
 
-- English or any language other than Korean
+- Interface languages other than Korean
 - Windows and Linux
 
 ## Costs and privacy
@@ -68,12 +68,10 @@ Please do not open a public issue. See [SECURITY.md](SECURITY.md).
 
 ## Where to start reading
 
-The linked documents are in Korean.
+Start with the first three guides to use the village. The second row covers the protocol and the codebase.
 
-| Who | Order |
-|---|---|
-| Users | This page → [Guided start](docs/시그렌_개인앱_처음안내.md) |
-| AI coding tools | [AGENTS.md](AGENTS.md) → [Core map](docs/시그렌_핵심.md) → one document for the feature you are changing |
+- [Getting started](docs/en/getting-started.md) · [My Turn](docs/en/my-turn.md) · [Village activity](docs/en/village.md)
+- [Reports and requests](docs/en/reports.md) · [Message format](docs/en/messages.md) · [Architecture](docs/en/architecture.md)
 
 | Folder | What is in it |
 |---|---|
@@ -98,4 +96,4 @@ Sigren is licensed under the [MIT License](LICENSE). Third-party software and as
 
 ## Third-party software and images
 
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). In the app, open 「쓰인 공개 소프트웨어」 in settings.
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). In the app, open Third-party software in settings.

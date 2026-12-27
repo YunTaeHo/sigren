@@ -1,6 +1,6 @@
 # 시그렌
 
-[English](README.md)
+[English](README.md) · **한국어** · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
 내 맥에서 돌아가는 작은 3D 마을입니다. 여러 AI 팀원에게 일을 맡기고, **내가 답할 차례인 것**만 「내 차례」 한곳에서 봅니다. 사용자가 직접 깔고 로그인한 Claude Code를 실행합니다.
 
@@ -68,10 +68,10 @@ node apps/server/start-personal.mjs
 
 ## 어디부터 읽나
 
-| 누가 | 순서 |
-|---|---|
-| 쓰는 사람 | 이 문서 → [처음 안내](docs/시그렌_개인앱_처음안내.md) |
-| 코드를 고치는 AI | [AGENTS.md](AGENTS.md) → [핵심 지도](docs/시그렌_핵심.md) → 고칠 기능의 문서 하나 |
+첫 줄은 사용 안내이고, 둘째 줄은 개발 문서입니다.
+
+- [처음 안내](docs/ko/getting-started.md) · [내 차례](docs/ko/my-turn.md) · [마을 활동](docs/ko/village.md)
+- [보고와 부탁](docs/ko/reports.md) · [메시지 형식](docs/ko/messages.md) · [핵심 지도](docs/ko/architecture.md)
 
 | 폴더 | 내용 |
 |---|---|
