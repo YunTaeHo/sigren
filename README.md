@@ -4,6 +4,10 @@
 
 Sigren is a small 3D village that runs on your Mac. You give work to several AI teammates, and everything that needs *your* answer is collected in one place called 「내 차례」 (My turn). It runs Claude Code, which you install and sign in to yourself.
 
+![Sigren’s 3D village with the central castle, team buildings, and My Turn in the top bar](./sigren-village.jpg)
+
+*The village before Claude Code is connected. The question mark next to My Turn means Sigren can’t check terminal sessions yet.*
+
 **The interface is in Korean only.** This is an early version made by one person.
 
 Sigren is an independent project. It is not made, endorsed, or sponsored by Anthropic. Claude and Claude Code are trademarks of Anthropic.
